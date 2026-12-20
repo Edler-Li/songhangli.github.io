@@ -45,7 +45,7 @@ Bachelor of Arts, Physics and Mathematics (May 2025)  <br />
 
 **Skills**
 ---
-**EDA Tools & Design Software**: Cadence(Composer, Virtuoso, Spectre), Mentor(Calibre,  xRC), Xilinx Vivado, LT SPICE, NG SPICE, Xschem, KLayout, MATLAB, Arduino IDE. <br />
+**EDA Tools & Design Software**: Cadence(Composer, Virtuoso, Spectre, Maestro), Mentor(Calibre,  xRC), Xilinx Vivado, LT SPICE, NG SPICE, Xschem, KLayout, MATLAB, Arduino IDE. <br />
 
 **Hardware & Instrumentation**: Monochrometer SR430, Stanford Research System Multichannel Photon Counter, Oscilloscopes, Waveform Generators, M-2000 J.A. Woollam Spectrum ellipsometry. <br />
 
