@@ -9,8 +9,8 @@ read_time: true
 authors:
   - Eli Johnson
   - Maxwell Drucker
-  - Songhang Li
   - Manuel Garcia
+  - Songhang Li
 teaser: /images/projects/chipathon2026/teaser.png
 ---
 

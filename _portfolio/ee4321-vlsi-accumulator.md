@@ -1,5 +1,5 @@
 ---
-title: "8-Bit Microprocessor Core in 65 nm CMOS"
+title: "8-Bit Microprocessor Core"
 excerpt: "Under Construction · 8-bit accumulator with eight bytes of SRAM, an adder/subtractor and a three-stage left shifter."
 collection: portfolio
 date: 2026-12-14
@@ -7,7 +7,7 @@ role: VLSI Designer · Project
 authors:
   - Songhang Li
   - Micheal
-institution: Columbia University EE4321 · Digital VLSI · TSMC 65 nm CMOS
+institution: Columbia University EE4321 · Digital VLSI · Fall 2026 · TSMC 65 nm CMOS
 read_time: true
 status: Under Construction
 teaser: /images/projects/ee4321-vlsi-accumulator/core-layout.png
