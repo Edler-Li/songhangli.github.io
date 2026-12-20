@@ -10,11 +10,12 @@ redirect_from:
 Hi! I'm a senior at Columbia University, majoring in _Electrical Engineering_ as part of a dual-degree combined plan with Franklin & Marshall College, where I completed my B.A. in _Physics_ and _Mathematics_ and received the Frank Durrell Enck Memorial Prize in Physics.
 
 
-My research interests lie in analog and digital VLSI design, and solid state materials and devices.
+My research interests lie in analog and digital VLSI design.
 
-Currently, I am working on the thin film material in The Columbia Laboratory for Unconventional Electronics ([CLUE](https://kymissis.columbia.edu)).
+<!-- Currently, I am working on the thin film material in The Columbia Laboratory for Unconventional Electronics ([CLUE](https://kymissis.columbia.edu)). -->
 
 Previously, I contributed to research projects in the laboratories of <br />
+• [Professor Ioannis (John) Kymissis](https://kymissis.columbia.edu), where I investigated on the beta phase preservation of the PLZT thin film in The Columbia Laboratory for Unconventional Electronics ([CLUE](https://kymissis.columbia.edu)), <br />
 • [Professor John Kenneth Krebs](https://www.fandm.edu/directory/ken-krebs.html), where I worked on Eu3+ Luminescence as a probe of local crystallinity, and <br />
 • [Professor Lin Zhang](https://sites.google.com/site/linzhangmaterials), where I focused on hydrogel based piezoelectric sensors for wearable devices.<br />
 
