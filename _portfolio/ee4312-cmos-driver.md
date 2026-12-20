@@ -4,7 +4,7 @@ excerpt: "A gain-of-two driver for a 1 MΩ ∥ 20 pF oscilloscope input. In simu
 collection: portfolio
 date: 2026-12-17
 role: Analog IC Design and Simulation
-institution: EE4312 · Analog Electronic Circuits · Fall 2026 · TSMC 25nm CMOS
+institution: Columbia University EE4312 · Analog Electronic Circuits · Fall 2026 · TSMC 25nm CMOS
 read_time: true
 status: Under Construction
 authors:

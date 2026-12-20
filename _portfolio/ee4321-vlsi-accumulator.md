@@ -7,7 +7,7 @@ role: VLSI Designer · Project
 authors:
   - Songhang Li
   - Micheal
-institution: EE4321 Digital VISL· TSMC 65 nm CMOS
+institution: Columbia University EE4321 · Digital VLSI · TSMC 65 nm CMOS
 read_time: true
 status: Under Construction
 teaser: /images/projects/ee4321-vlsi-accumulator/core-layout.png
